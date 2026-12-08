@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Timothé LEJOSNE
+title: Timothe LEJOSNE
 parent: Journal de bord
 has_children: true
 ---
