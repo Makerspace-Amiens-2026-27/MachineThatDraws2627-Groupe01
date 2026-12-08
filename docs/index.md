@@ -264,8 +264,8 @@ Suivi séance par séance de l'avancement de chaque membre de l'équipe.
 
 | Membre | Pôle | Journal de bord |
 | :--- | :--- | :--- |
-| Nathan Baronick | À compléter | [Voir le journal](journal/Nathan_BARONICK/) |
-| Timothé Lejosne | À compléter | [Voir le journal](journal/Timothe_LEJOSNE/) |
-| Archibald Rozie | À compléter | [Voir le journal](journal/Archibald_ROZIE/) |
-| Lylian Coelho | À compléter | [Voir le journal](journal/Lylian_COELHO/) |
-| Romain Magnier | À compléter | [Voir le journal](journal/Romain_MAGNIER/) |
+| Nathan Baronick | Chaîne logicielle & IHM Web/Coordination documentation & GitHub | [Voir le journal](journal/Nathan_BARONICK/) |
+| Timothé Lejosne | Coordination & planning/Effecteur & Axe Z | [Voir le journal](journal/Timothe_LEJOSNE/) |
+| Archibald Rozie | Énergie, électronique, firmware GRBL & sécurité | [Voir le journal](journal/Archibald_ROZIE/) |
+| Lylian Coelho | Déplacement planaire X/Y | [Voir le journal](journal/Lylian_COELHO/) |
+| Romain Magnier | Structure porteuse, maintien papier & sécurité mécanique/Coordination & planning | [Voir le journal](journal/Romain_MAGNIER/) |
