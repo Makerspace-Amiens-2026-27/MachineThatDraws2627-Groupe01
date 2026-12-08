@@ -12,7 +12,7 @@ title: Équipe et rôles
 |---|---|---|
 | Timothé LEJOSNE | 2e année pré-ingénieur — UniLaSalle Amiens | [@timothe-lejosne](https://github.com/timothe-lejosne) |
 | Nathan BARONICK | 2e année pré-ingénieur — UniLaSalle Amiens | [@Nayhyx](https://github.com/Nayhyx) |
-| Archibald ROZIE | 2e année pré-ingénieur — UniLaSalle Amiens | [@pseudo](https://github.com/pseudo) |
+| Archibald ROZIE | 2e année pré-ingénieur — UniLaSalle Amiens | [@Archibaldkrsty](https://github.com/Archibaldkrsty) |
 | Lylian COELHO | 2e année pré-ingénieur — UniLaSalle Amiens | [@lylianoman](https://github.com/lylianoman) |
 | Romain MAGNIER | 2e année pré-ingénieur — UniLaSalle Amiens | [@pseudo](https://github.com/pseudo) |
 
