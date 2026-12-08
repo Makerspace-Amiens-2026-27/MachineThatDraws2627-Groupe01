@@ -18,17 +18,19 @@ Suivi régulier de l'avancement du projet, séance par séance et par membre de 
 {% for membre in membres %}
 {% assign seances = site.pages | where: "parent", membre.title | sort: "title" %}
 {% assign derniere = seances | last %}
-<a class="mtd-card mtd-card-link" href="{{ membre.url | relative_url }}">
-  <div class="mtd-card-meta">
-    <h3>{{ membre.title }}</h3>
-    <span class="mtd-badge">{{ seances.size }} {% if seances.size > 1 %}séances{% else %}séance{% endif %}</span>
-  </div>
-  {% if derniere %}
-  <p class="mtd-card-sub">Dernière : {{ derniere.title }}</p>
-  {% else %}
-  <p class="mtd-card-sub">Aucune séance enregistrée pour le moment.</p>
-  {% endif %}
-</a>
+<div class="mtd-card mtd-card-wrap">
+  <a class="mtd-card-link" href="{{ membre.url | relative_url }}">
+    <span class="mtd-card-meta">
+      <span class="mtd-card-title">{{ membre.title }}</span>
+      <span class="mtd-badge">{{ seances.size }} {% if seances.size > 1 %}séances{% else %}séance{% endif %}</span>
+    </span>
+    {% if derniere %}
+    <span class="mtd-card-sub">Dernière : {{ derniere.title }}</span>
+    {% else %}
+    <span class="mtd-card-sub">Aucune séance enregistrée pour le moment.</span>
+    {% endif %}
+  </a>
+</div>
 {% endfor %}
 </div>
 
