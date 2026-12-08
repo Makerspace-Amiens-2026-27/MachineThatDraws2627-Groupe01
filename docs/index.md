@@ -14,7 +14,7 @@ permalink: /
 Concevoir et fabriquer un traceur cartésien capable de reproduire fidèlement une image numérique sur papier, piloté directement depuis un navigateur web sans aucun logiciel à installer.
 
 [Ouvrir l'interface de pilotage](controle.md){: .btn .btn-primary .fs-5 .mb-2 .mr-2 }
-[Dépôt GitHub]({{ site.gh_edit_repository }}){: .btn .fs-5 .mb-2 .mr-2 }
+[Dépôt GitHub](https://github.com/Makerspace-Amiens-2026-27/MachineThatDraws2627-Groupe01){: .btn .fs-5 .mb-2 .mr-2 }
 [CAO sur Onshape](https://cad.onshape.com/){: .btn .fs-5 .mb-2 }
 
 </div>
@@ -74,6 +74,127 @@ Suivi séance par séance de l'avancement de chaque membre de l'équipe.
 
 </div>
 
+## Avancement du projet
+
+<div class="mtd-progress-box">
+  <div class="mtd-progress-header">
+    <strong>Progression globale (POC S1 → Final S2)</strong>
+    <span id="mtd-progress-text">0 %</span>
+  </div>
+  <div class="mtd-progress-bar">
+    <div id="mtd-progress-fill" class="mtd-progress-fill"></div>
+  </div>
+
+  <div class="mtd-filters">
+    <button class="mtd-filter-btn active" data-filter="all">Tous</button>
+    <button class="mtd-filter-btn" data-filter="gestion">Gestion</button>
+    <button class="mtd-filter-btn" data-filter="meca">Mécanique</button>
+    <button class="mtd-filter-btn" data-filter="elec">Électronique</button>
+    <button class="mtd-filter-btn" data-filter="logiciel">Logiciel</button>
+  </div>
+
+  <table id="mtd-tracker-table">
+    <thead>
+      <tr>
+        <th>Tâche</th>
+        <th>Pôle</th>
+        <th>Jalon</th>
+        <th>Statut</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr data-pole="gestion" data-status="done">
+        <td>Objectifs, CdCF hiérarchisé et diagrammes FAST</td>
+        <td>Gestion</td>
+        <td>POC S1</td>
+        <td><span class="mtd-status mtd-status-done">Terminé</span></td>
+      </tr>
+      <tr data-pole="gestion" data-status="done">
+        <td>Recherche de l'existant et choix d'architecture</td>
+        <td>Gestion</td>
+        <td>POC S1</td>
+        <td><span class="mtd-status mtd-status-done">Terminé</span></td>
+      </tr>
+      <tr data-pole="meca" data-status="wip">
+        <td>Modélisation CAO du portique et premières impressions 3D</td>
+        <td>Mécanique</td>
+        <td>POC S1</td>
+        <td><span class="mtd-status mtd-status-wip">En cours</span></td>
+      </tr>
+      <tr data-pole="meca" data-status="todo">
+        <td>Tests mécaniques (bushings PTFE, axe Z par gravité)</td>
+        <td>Mécanique</td>
+        <td>POC S1</td>
+        <td><span class="mtd-status mtd-status-todo">À faire</span></td>
+      </tr>
+      <tr data-pole="elec" data-status="todo">
+        <td>Réglage Vref drivers et test servo Fitec sous GRBL</td>
+        <td>Électronique</td>
+        <td>POC S1</td>
+        <td><span class="mtd-status mtd-status-todo">À faire</span></td>
+      </tr>
+      <tr data-pole="logiciel" data-status="wip">
+        <td>Interface web (seuillage, parser SVG → G-Code, simulateur)</td>
+        <td>Logiciel</td>
+        <td>POC S1</td>
+        <td><span class="mtd-status mtd-status-wip">En cours</span></td>
+      </tr>
+      <tr data-pole="logiciel" data-status="todo">
+        <td>Test envoi Web Serial sur MakerUno + gestion axe Z (M3/M5)</td>
+        <td>Logiciel</td>
+        <td>POC S1</td>
+        <td><span class="mtd-status mtd-status-todo">À faire</span></td>
+      </tr>
+      <tr data-pole="logiciel" data-status="todo">
+        <td>Algorithmes de tracé pour images complexes (portraits)</td>
+        <td>Logiciel</td>
+        <td>Final S2</td>
+        <td><span class="mtd-status mtd-status-todo">À faire</span></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<script>
+(function() {
+  const rows = Array.from(document.querySelectorAll('#mtd-tracker-table tbody tr'));
+  const buttons = document.querySelectorAll('.mtd-filter-btn');
+  const fill = document.getElementById('mtd-progress-fill');
+  const text = document.getElementById('mtd-progress-text');
+
+  function updateProgress(visibleRows) {
+    if (!visibleRows.length) return;
+    let score = 0;
+    let doneCount = 0;
+    visibleRows.forEach(row => {
+      const s = row.dataset.status;
+      if (s === 'done') { score += 1; doneCount += 1; }
+      else if (s === 'wip') { score += 0.5; }
+    });
+    const pct = Math.round((score / visibleRows.length) * 100);
+    fill.style.width = pct + '%';
+    text.textContent = pct + ' % (' + doneCount + '/' + visibleRows.length + ' terminées)';
+  }
+
+  buttons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      buttons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      const visible = [];
+      rows.forEach(row => {
+        const show = filter === 'all' || row.dataset.pole === filter;
+        row.style.display = show ? '' : 'none';
+        if (show) visible.push(row);
+      });
+      updateProgress(visible);
+    });
+  });
+
+  updateProgress(rows);
+})();
+</script>
+
 ## Le projet en 3D
 
 <div class="mtd-placeholder">
@@ -109,14 +230,12 @@ Suivi séance par séance de l'avancement de chaque membre de l'équipe.
 </div>
 -->
 
-Bloc équipe
 ## L'équipe
 
 | Membre | Pôle | Journal de bord |
 | :--- | :--- | :--- |
-| Nathan Baronick | À compléter | [Voir le journal](journal/Nathabn_BARONICK/) |
-| Timothé Lejosne | À compléter | [Voir le journal](journal/Timothe_LEJOSNE/) |
+| Nathan Baronick | À compléter | [Voir le journal](journal/nathan/) |
+| Timothé Lejosne | À compléter | [Voir le journal](journal/timothe/) |
 | Archibald Rozie | À compléter | [Voir le journal](journal/archibald/) |
-| Lylian Coelho | À compléter | [Voir le journal](journal/Lylian_COELHO/) |
+| Lylian Coelho | À compléter | [Voir le journal](journal/lylian/) |
 | Romain Magnier | À compléter | [Voir le journal](journal/romain/) |
--->
