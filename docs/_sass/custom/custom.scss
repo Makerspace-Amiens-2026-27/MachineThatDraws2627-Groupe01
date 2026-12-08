@@ -235,3 +235,73 @@ a {
   background: #f1f5f9;
   color: #475569;
 }
+
+// Cartes entièrement cliquables
+a.mtd-card-link {
+  display: block;
+  text-decoration: none !important;
+  color: inherit !important;
+
+  &:hover h3 {
+    color: $mtd-blue;
+  }
+}
+
+.mtd-card-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.45rem;
+}
+
+.mtd-card-sub {
+  font-size: 0.82rem;
+  color: $mtd-text-muted;
+  margin-top: 0.5rem !important;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+// Liste des séances (timeline légère)
+.mtd-log-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin: 1.25rem 0 2rem;
+}
+
+a.mtd-log-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  background: #ffffff;
+  border: 1px solid $mtd-border;
+  border-left: 3px solid $mtd-blue;
+  border-radius: 6px;
+  padding: 0.85rem 1.1rem;
+  text-decoration: none !important;
+  color: #1e293b !important;
+  transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+
+  &:hover {
+    background-color: $mtd-bg-soft;
+    border-color: $mtd-blue;
+    transform: translateX(3px);
+  }
+}
+
+.mtd-log-title {
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.mtd-log-author {
+  font-size: 0.8rem;
+  color: $mtd-blue;
+  background: rgba(43, 91, 132, 0.08);
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}

@@ -3,22 +3,51 @@ layout: default
 title: Journal de bord
 nav_order: 8
 has_children: true
+has_toc: false
 ---
 
 # Journal de bord
 
-{: .a_supprimer }
-> Chaque membre de l'équipe tient **son propre** journal : une page par séance de
-> travail, pendant les heures prévues **ou en dehors**. 5 à 10 minutes en fin de
-> séance suffisent.
->
-> **Ajouter une séance :**
-> 1. copiez le fichier `docs/journal/_modele-seance.md` dans **votre** dossier
->    (par exemple `docs/journal/etudiant-1/`) ;
-> 2. renommez la copie avec la date du jour : `2026-09-23.md` ;
-> 3. remplissez l'en-tête (`title`, `parent`) et les trois rubriques.
->
-> Commencez le titre par la date au format `AAAA-MM-JJ` : les séances
-> s'afficheront alors dans l'ordre chronologique dans le menu.
->
-> Voir [Tenir un journal de bord](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/tutorials/journal-de-bord/).
+Suivi régulier de l'avancement du projet, séance par séance et par membre de l'équipe.
+
+## Journaux individuels
+
+{% assign membres = site.pages | where: "parent", "Journal de bord" | sort: "title" %}
+
+<div class="mtd-grid-2">
+{% for membre in membres %}
+{% assign seances = site.pages | where: "parent", membre.title | sort: "title" %}
+{% assign derniere = seances | last %}
+<a class="mtd-card mtd-card-link" href="{{ membre.url | relative_url }}">
+  <div class="mtd-card-meta">
+    <h3>{{ membre.title }}</h3>
+    <span class="mtd-badge">{{ seances.size }} {% if seances.size > 1 %}séances{% else %}séance{% endif %}</span>
+  </div>
+  {% if derniere %}
+  <p class="mtd-card-sub">Dernière : {{ derniere.title }}</p>
+  {% else %}
+  <p class="mtd-card-sub">Aucune séance enregistrée pour le moment.</p>
+  {% endif %}
+</a>
+{% endfor %}
+</div>
+
+## Dernières séances de l'équipe
+
+{% assign toutes_seances = site.pages | where: "grand_parent", "Journal de bord" | sort: "title" | reverse %}
+
+{% if toutes_seances.size > 0 %}
+<div class="mtd-log-list">
+{% for seance in toutes_seances limit: 5 %}
+<a class="mtd-log-item" href="{{ seance.url | relative_url }}">
+  <span class="mtd-log-title">{{ seance.title }}</span>
+  <span class="mtd-log-author">{{ seance.parent }}</span>
+</a>
+{% endfor %}
+</div>
+{% else %}
+<div class="mtd-placeholder">
+  <strong>Aucune séance publiée</strong>
+  Les entrées de l'équipe s'afficheront ici automatiquement.
+</div>
+{% endif %}
