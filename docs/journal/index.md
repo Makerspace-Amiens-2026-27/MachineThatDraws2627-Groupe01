@@ -12,26 +12,26 @@ Suivi régulier de l'avancement du projet, séance par séance et par membre de 
 
 ## Journaux individuels
 
-{% assign membres = site.pages | where: "parent", "Journal de bord" | sort: "title" %}
+{%- assign membres = site.pages | where: "parent", "Journal de bord" | sort: "title" -%}
 
 <div class="mtd-grid-2">
-{% for membre in membres %}
-{% assign seances = site.pages | where: "parent", membre.title | sort: "title" %}
-{% assign derniere = seances | last %}
+{%- for membre in membres -%}
+{%- assign seances = site.pages | where: "parent", membre.title | sort: "title" -%}
+{%- assign derniere = seances | last -%}
 <div class="mtd-card mtd-card-wrap">
-  <a class="mtd-card-link" href="{{ membre.url | relative_url }}">
-    <span class="mtd-card-meta">
-      <span class="mtd-card-title">{{ membre.title }}</span>
-      <span class="mtd-badge">{{ seances.size }} {% if seances.size > 1 %}séances{% else %}séance{% endif %}</span>
-    </span>
-    {% if derniere %}
-    <span class="mtd-card-sub">Dernière : {{ derniere.title }}</span>
-    {% else %}
-    <span class="mtd-card-sub">Aucune séance enregistrée pour le moment.</span>
-    {% endif %}
-  </a>
+<a class="mtd-card-link" href="{{ membre.url | relative_url }}">
+<span class="mtd-card-meta">
+<span class="mtd-card-title">{{ membre.title }}</span>
+<span class="mtd-badge">{{ seances.size }} {% if seances.size > 1 %}séances{% else %}séance{% endif %}</span>
+</span>
+{%- if derniere -%}
+<span class="mtd-card-sub">Dernière : {{ derniere.title }}</span>
+{%- else -%}
+<span class="mtd-card-sub">Aucune séance enregistrée pour le moment.</span>
+{%- endif -%}
+</a>
 </div>
-{% endfor %}
+{%- endfor -%}
 </div>
 
 ## Dernières séances de l'équipe
