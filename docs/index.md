@@ -234,8 +234,8 @@ Suivi séance par séance de l'avancement de chaque membre de l'équipe.
 
 | Membre | Pôle | Journal de bord |
 | :--- | :--- | :--- |
-| Nathan Baronick | À compléter | [Voir le journal](journal/nathan/) |
-| Timothé Lejosne | À compléter | [Voir le journal](journal/timothe/) |
-| Archibald Rozie | À compléter | [Voir le journal](journal/archibald/) |
-| Lylian Coelho | À compléter | [Voir le journal](journal/lylian/) |
-| Romain Magnier | À compléter | [Voir le journal](journal/romain/) |
+| Nathan Baronick | À compléter | [Voir le journal](journal/Nathan_BARONICK/) |
+| Timothé Lejosne | À compléter | [Voir le journal](journal/Timothe_LEJOSNE/) |
+| Archibald Rozie | À compléter | [Voir le journal](journal/Archibald_ROZIE/) |
+| Lylian Coelho | À compléter | [Voir le journal](journal/Lylian_COELHO/) |
+| Romain Magnier | À compléter | [Voir le journal](journal/Romain_MAGNIER/) |
