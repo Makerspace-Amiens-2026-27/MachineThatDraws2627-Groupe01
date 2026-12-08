@@ -78,7 +78,7 @@ Suivi séance par séance de l'avancement de chaque membre de l'équipe.
 
 <div class="mtd-progress-box">
   <div class="mtd-progress-header">
-    <strong>Progression globale (POC S1 → Final S2)</strong>
+    <strong>Progression globale (POC S1 → Machine finale S2)</strong>
     <span id="mtd-progress-text">0 %</span>
   </div>
   <div class="mtd-progress-bar">
@@ -86,7 +86,7 @@ Suivi séance par séance de l'avancement de chaque membre de l'équipe.
   </div>
 
   <div class="mtd-filters">
-    <button class="mtd-filter-btn active" data-filter="all">Tous</button>
+    <button class="mtd-filter-btn active" data-filter="all">Toutes les étapes</button>
     <button class="mtd-filter-btn" data-filter="gestion">Gestion</button>
     <button class="mtd-filter-btn" data-filter="meca">Mécanique</button>
     <button class="mtd-filter-btn" data-filter="elec">Électronique</button>
@@ -96,7 +96,7 @@ Suivi séance par séance de l'avancement de chaque membre de l'équipe.
   <table id="mtd-tracker-table">
     <thead>
       <tr>
-        <th>Tâche</th>
+        <th>Grande étape</th>
         <th>Pôle</th>
         <th>Jalon</th>
         <th>Statut</th>
@@ -104,50 +104,80 @@ Suivi séance par séance de l'avancement de chaque membre de l'équipe.
     </thead>
     <tbody>
       <tr data-pole="gestion" data-status="done">
-        <td>Objectifs, CdCF hiérarchisé et diagrammes FAST</td>
+        <td>Définir les objectifs du projet et le cahier des charges</td>
         <td>Gestion</td>
         <td>POC S1</td>
         <td><span class="mtd-status mtd-status-done">Terminé</span></td>
       </tr>
       <tr data-pole="gestion" data-status="done">
-        <td>Recherche de l'existant et choix d'architecture</td>
+        <td>Étudier les machines existantes et valider nos grands choix</td>
         <td>Gestion</td>
         <td>POC S1</td>
         <td><span class="mtd-status mtd-status-done">Terminé</span></td>
       </tr>
+      <tr data-pole="gestion" data-status="wip">
+        <td>Mettre en place le site de documentation et le suivi d'équipe</td>
+        <td>Gestion</td>
+        <td>POC S1</td>
+        <td><span class="mtd-status mtd-status-wip">En cours</span></td>
+      </tr>
       <tr data-pole="meca" data-status="wip">
-        <td>Modélisation CAO du portique et premières impressions 3D</td>
+        <td>Modéliser la machine en 3D et imprimer les premières pièces</td>
         <td>Mécanique</td>
         <td>POC S1</td>
         <td><span class="mtd-status mtd-status-wip">En cours</span></td>
       </tr>
       <tr data-pole="meca" data-status="todo">
-        <td>Tests mécaniques (bushings PTFE, axe Z par gravité)</td>
+        <td>Tester le porte-stylo et assembler le premier prototype</td>
         <td>Mécanique</td>
         <td>POC S1</td>
         <td><span class="mtd-status mtd-status-todo">À faire</span></td>
       </tr>
       <tr data-pole="elec" data-status="todo">
-        <td>Réglage Vref drivers et test servo Fitec sous GRBL</td>
+        <td>Préparer la carte électronique, régler et tester les moteurs</td>
+        <td>Électronique</td>
+        <td>POC S1</td>
+        <td><span class="mtd-status mtd-status-todo">À faire</span></td>
+      </tr>
+      <tr data-pole="elec" data-status="todo">
+        <td>Tester la levée et la pose automatique du stylo</td>
         <td>Électronique</td>
         <td>POC S1</td>
         <td><span class="mtd-status mtd-status-todo">À faire</span></td>
       </tr>
       <tr data-pole="logiciel" data-status="wip">
-        <td>Interface web (seuillage, parser SVG → G-Code, simulateur)</td>
+        <td>Créer l'interface web pour convertir une image et simuler le tracé</td>
         <td>Logiciel</td>
         <td>POC S1</td>
         <td><span class="mtd-status mtd-status-wip">En cours</span></td>
       </tr>
       <tr data-pole="logiciel" data-status="todo">
-        <td>Test envoi Web Serial sur MakerUno + gestion axe Z (M3/M5)</td>
+        <td>Connecter le site à la machine et réussir un premier dessin simple</td>
         <td>Logiciel</td>
         <td>POC S1</td>
         <td><span class="mtd-status mtd-status-todo">À faire</span></td>
       </tr>
+      <tr data-pole="meca" data-status="todo">
+        <td>Fiabiliser la mécanique (précision, maintien de la feuille, format A4)</td>
+        <td>Mécanique</td>
+        <td>Final S2</td>
+        <td><span class="mtd-status mtd-status-todo">À faire</span></td>
+      </tr>
+      <tr data-pole="elec" data-status="todo">
+        <td>Finaliser le câblage et ajouter les sécurités (fins de course, arrêt d'urgence)</td>
+        <td>Électronique</td>
+        <td>Final S2</td>
+        <td><span class="mtd-status mtd-status-todo">À faire</span></td>
+      </tr>
       <tr data-pole="logiciel" data-status="todo">
-        <td>Algorithmes de tracé pour images complexes (portraits)</td>
+        <td>Gérer le dessin d'images complexes et de portraits détaillés</td>
         <td>Logiciel</td>
+        <td>Final S2</td>
+        <td><span class="mtd-status mtd-status-todo">À faire</span></td>
+      </tr>
+      <tr data-pole="gestion" data-status="todo">
+        <td>Préparer le poster, la vidéo et la démonstration finale</td>
+        <td>Gestion</td>
         <td>Final S2</td>
         <td><span class="mtd-status mtd-status-todo">À faire</span></td>
       </tr>
