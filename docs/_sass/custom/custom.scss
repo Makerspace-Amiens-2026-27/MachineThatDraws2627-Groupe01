@@ -144,3 +144,94 @@ a {
     margin-bottom: 0.25rem;
   }
 }
+
+.anchor-heading {
+  display: none !important;
+}
+
+// Tableau d'avancement interactif
+.mtd-progress-box {
+  background: #ffffff;
+  border: 1px solid $mtd-border;
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.mtd-progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  font-size: 0.92rem;
+  color: #1e293b;
+}
+
+.mtd-progress-bar {
+  width: 100%;
+  height: 10px;
+  background-color: #e2e8f0;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.mtd-progress-fill {
+  height: 100%;
+  width: 0%;
+  background-color: $mtd-blue;
+  transition: width 0.35s ease;
+}
+
+.mtd-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.mtd-filter-btn {
+  background: $mtd-bg-soft;
+  border: 1px solid $mtd-border;
+  color: #334155;
+  border-radius: 6px;
+  padding: 0.3rem 0.75rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+
+  &:hover {
+    border-color: $mtd-blue;
+    color: $mtd-blue;
+  }
+
+  &.active {
+    background: $mtd-blue;
+    border-color: $mtd-blue;
+    color: #ffffff;
+  }
+}
+
+.mtd-status {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.mtd-status-done {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.mtd-status-wip {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.mtd-status-todo {
+  background: #f1f5f9;
+  color: #475569;
+}
