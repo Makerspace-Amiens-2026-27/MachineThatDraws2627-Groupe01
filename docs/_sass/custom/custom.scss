@@ -1,0 +1,146 @@
+// Palette sobre "Bleu acier & papier"
+$mtd-blue: #2b5b84;
+$mtd-blue-dark: #1e4363;
+$mtd-bg-soft: #f5f8fb;
+$mtd-border: #dce5ef;
+$mtd-text-muted: #526071;
+
+// Remplace le violet par défaut de Just the Docs
+a {
+  color: \$mtd-blue;
+  &:hover {
+    color: \$mtd-blue-dark;
+  }
+}
+
+.side-bar {
+  background-color: #f8fafc;
+  border-right: 1px solid \$mtd-border;
+}
+
+.nav-list .nav-list-item .nav-list-link.active,
+.nav-list .nav-list-item .nav-list-link:hover {
+  color: \$mtd-blue;
+  background-image: linear-gradient(-90deg, rgba(43, 91, 132, 0.08) 0%, rgba(43, 91, 132, 0) 100%);
+}
+
+.btn-primary {
+  background-color: \$mtd-blue !important;
+  background-image: none !important;
+  border: 1px solid \$mtd-blue !important;
+  color: #fff !important;
+  &:hover {
+    background-color: \$mtd-blue-dark !important;
+    border-color: \$mtd-blue-dark !important;
+  }
+}
+
+// Bandeau d'accueil façon feuille à points
+.mtd-hero {
+  background-color: \$mtd-bg-soft;
+  background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+  background-size: 18px 18px;
+  border: 1px solid \$mtd-border;
+  border-left: 4px solid \$mtd-blue;
+  border-radius: 8px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+
+  h1 {
+    margin-top: 0.4rem !important;
+    margin-bottom: 0.75rem !important;
+    color: #1e293b;
+  }
+
+  p {
+    color: #334155;
+    max-width: 65ch;
+  }
+}
+
+.mtd-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: \$mtd-blue;
+  background-color: rgba(43, 91, 132, 0.1);
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+}
+
+// Grilles de cartes (2 ou 3 colonnes, responsive)
+.mtd-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.mtd-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0 2rem;
+}
+
+.mtd-card {
+  background: #ffffff;
+  border: 1px solid \$mtd-border;
+  border-radius: 8px;
+  padding: 1.15rem 1.25rem;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    border-color: \$mtd-blue;
+    transform: translateY(-2px);
+  }
+
+  h3 {
+    margin-top: 0 !important;
+    margin-bottom: 0.4rem !important;
+    font-size: 1rem !important;
+    color: #1e293b;
+  }
+
+  p {
+    margin-bottom: 0 !important;
+    font-size: 0.9rem;
+    color: \$mtd-text-muted;
+  }
+}
+
+// Encadré mise en avant de l'interface de pilotage
+.mtd-spotlight {
+  background: linear-gradient(135deg, #f5f8fb 0%, #eaf1f8 100%);
+  border: 1px solid #c5d6e8;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1.5rem 0 2rem;
+
+  h2 {
+    margin-top: 0 !important;
+    border-bottom: none !important;
+    padding-bottom: 0 !important;
+    font-size: 1.25rem !important;
+    color: \$mtd-blue-dark;
+  }
+}
+
+// Emplacements en attente (3D, poster, vidéo)
+.mtd-placeholder {
+  background-color: #fafbfc;
+  border: 1.5px dashed #cbd5e1;
+  border-radius: 8px;
+  padding: 1.75rem 1.25rem;
+  text-align: center;
+  color: \$mtd-text-muted;
+  font-size: 0.92rem;
+
+  strong {
+    display: block;
+    color: #334155;
+    margin-bottom: 0.25rem;
+  }
+}
