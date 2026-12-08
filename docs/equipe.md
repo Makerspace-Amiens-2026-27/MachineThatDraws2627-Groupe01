@@ -12,7 +12,7 @@ title: Équipe et rôles
 |---|---|---|
 | Timothé LEJOSNE | 2e année pré-ingénieur — UniLaSalle Amiens | [@timothe-lejosne](https://github.com/timothe-lejosne) |
 | Nathan BARONICK | 2e année pré-ingénieur — UniLaSalle Amiens | [@Nayhyx](https://github.com/Nayhyx) |
-| Archibald ROZIE | 2e année pré-ingénieur — UniLaSalle Amiens | [@pseudo](https://github.com/pseudo) |
+| Archibald ROZIE | 2e année pré-ingénieur — UniLaSalle Amiens | [@Archibaldkrsty](https://github.com/Archibaldkrsty) |
 | Lylian COELHO | 2e année pré-ingénieur — UniLaSalle Amiens | [@lylianoman](https://github.com/lylianoman) |
 | Romain MAGNIER | 2e année pré-ingénieur — UniLaSalle Amiens | [@pseudo](https://github.com/pseudo) |
 
@@ -27,8 +27,8 @@ La répartition suit directement le découpage de notre Cahier des Charges. Chaq
 | **Structure porteuse, maintien papier & sécurité mécanique** (`F1.3.1` à `F1.3.3`, `F4.1.1` à `F4.1.2`) | Romain MAGNIER | Timothé LEJOSNE / Nathan BARONICK | Châssis fixe et stabilité sur table, système d'immobilisation rapide de la feuille (`< 15 s`), encombrement/masse, intégration finale et ergonomie |
 | **Énergie, électronique, firmware GRBL & sécurité** (`F2.1.1` à `F2.3.3`) | Archibald ROZIE | Timothé LEJOSNE / Nathan BARONICK | Alimentation 12 V, câblage Arduino Uno + CNC Shield V3, réglage `Vref` des drivers, flash et config de GRBL-servo, arrêt d'urgence (`< 1 s`) et fins de course (S2) |
 | **Chaîne logicielle & IHM Web** (`F3.1.1` à `F3.3.3`) | Nathan BARONICK | Timothé LEJOSNE | Tests initiaux (Inkscape / GRBL-Plotter), puis développement du site web maison : import/vectorisation (`ImageTracerJS`), conversion SVG → G-code, prévisualisation et envoi via `Web Serial API` |
-| **Coordination & planning** (`F4.2.1` à `F4.2.3`) | Romain MAGNIER | Timothé LEJOSNE / Nathan BARONICK | Suivi des jalons (POC S1 / Journée des Projets S2), gestion des fabrications au MakerSpace et animation des points d'équipe |
-| **Coordination documentation & GitHub** (`F4.2.4`) | Timothé LEJOSNE | Nathan BARONICK | Cohérence du dépôt et du site GitHub Pages, traçabilité CdCF/études, suivi des journaux de bord et relecture croisée |
+| **Coordination & planning** (`F4.2.1` à `F4.2.3`) | Timothé LEJOSNE / Romain MAGNIER | Nathan BARONICK | Suivi des jalons (POC S1 / Journée des Projets S2), gestion des fabrications au MakerSpace et animation des points d'équipe |
+| **Coordination documentation & GitHub** (`F4.2.4`) | Nathan BARONICK | Timothé LEJOSNE | Cohérence du dépôt et du site GitHub Pages, traçabilité CdCF/études, suivi des journaux de bord et relecture croisée |
 
 
 ## Fonctionnement
